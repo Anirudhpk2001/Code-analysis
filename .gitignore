@@ -1,0 +1,84 @@
+# Environment variables and secrets
+.env
+.env.local
+.env.*.local
+.env.production
+.env.production.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+venv/
+ENV/
+env/
+.venv
+
+# Frontend - Node.js
+node_modules/
+frontend/node_modules/
+*.tsbuildinfo
+dist/
+.next/
+out/
+.nuxt/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+*.pem
+*.key
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+code_intel.db
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# IDE settings
+.editorconfig.local
+
+# Temporary files
+*.tmp
+tmp/
+temp/
